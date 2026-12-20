@@ -15,3 +15,6 @@ nav_order: 6
 
 
 ## Supervision
+
+- **Semester project:** Ruilong Wäckerlin, "The role of superinfection in multidrug resistance under antibiotic restriction and mixing" (2026), joint supervision with Roger Kouyos.
+- 
